@@ -225,9 +225,7 @@ Potential enhancements include:
 
 ## Author
 
-**Abhiram Baiju**
-
-M.Sc. Digital Forensics and Information Security  
+**Abhiram Baiju** 
 
 ## Project Focus
 
