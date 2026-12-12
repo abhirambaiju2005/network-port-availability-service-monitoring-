@@ -228,7 +228,6 @@ Potential enhancements include:
 **Abhiram Baiju**
 
 M.Sc. Digital Forensics and Information Security  
-JAIN School of Sciences
 
 ## Project Focus
 
